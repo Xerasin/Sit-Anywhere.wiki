@@ -71,11 +71,16 @@
 
 **CheckValidSit**  (Player ply, Table EyeTrace)
 > Checks if a sit is valid before sitting, takes priority over convars.
+> 
 > DONT RETURN ANYTHING UNLESS YOU WANT TO DISABLE THE ABOVE CONVARS!
+> 
 > return true to ALWAYS allow sit
+> 
 > return false to DISALLOW sit 
 
 **ShouldAllowSit** (Player ply)
 > Return false to disable sitting for a player, takes priority over convars.
+> 
 > return true to Allow the sit
+> 
 > return false to disallow the sit
