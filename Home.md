@@ -72,7 +72,7 @@
 
   Disables the use of the walk key on your server
 
-#Hooks 
+# Hooks 
 ## Client Hooks 
 **ShouldSit**(Player ply)
 
