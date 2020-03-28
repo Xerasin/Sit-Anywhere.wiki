@@ -57,6 +57,8 @@
 
 **sitting_allow_tight_places**: (Default: 0)
 > Allows sitting in places where a player cannot physically stand
+> 
+> Enabling this will enable a ceiling clipping exploit!
 
 # Hooks 
 ## Client Hooks 
