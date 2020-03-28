@@ -16,7 +16,7 @@
 
 ## Server ConVars
 **sitting_ent_mode**: (Default: 3)
-> 1&2 will act like 3 without any CPPI compatible Prop Protection
+> Changes what entities you can sit on (1&2 will act like 3 without a CPPI compatible Prop Protection)
 
 | Value |                                           Effect                                       |
 | ----- |:--------------------------------------------------------------------------------------:|
