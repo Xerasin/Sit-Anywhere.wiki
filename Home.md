@@ -63,4 +63,19 @@
 ## Server Hooks
 **OnPlayerSit**  (Player ply, Vector pos, Angle ang, Entity parent, Number parentbone, Entity vehicle)
 > Called whenever a player sits down
+> return false to cancel sit
       
+**OnGroundSit**  (Player ply, Table EyeTrace)
+> Called whenever a player sits down
+> return false to cancel ground sit
+
+**CheckValidSit**  (Player ply, Table EyeTrace)
+> Checks if a sit is valid before sitting, takes priority over convars.
+> DONT RETURN ANYTHING UNLESS YOU WANT TO DISABLE THE ABOVE CONVARS!
+> return true to ALWAYS allow sit
+> return false to DISALLOW sit 
+
+**ShouldAllowSit** (Player ply)
+> Return false to disable sitting for a player, takes priority over convars.
+> return true to Allow the sit
+> return false to disallow the sit
