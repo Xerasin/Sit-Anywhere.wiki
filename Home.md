@@ -1,3 +1,6 @@
+
+
+
 # ConVars
 
 ### Client ConVars
@@ -16,15 +19,15 @@
 
 ### Server ConVars
 **sitting_ent_mode**: (Default: 3)
-
-0 - Cannot sit on ANY entity
-
-1 - Cannot sit on any PLAYER owned entities 
-
-2 - Can only sit on your own entities, world entities, or entities that are not owned
-
-3 - Can sit on any entity
 (1&2 will act like 3 without any CPPI compatible Prop Protection)
+
+| Value |                                           Effect                                       |
+| ----- |:--------------------------------------------------------------------------------------:|
+|   0   | Cannot sit on ANY entity                                                               |
+|   1   | Cannot sit on any PLAYER owned entities                                                |
+|   2   | Can only sit on your own entities, world entities, or entities that are not owned      |
+|   3   | Can sit on any entity                                                                  |
+
 
 
 **sitting_can_sit_on_players**: (Default: 1)
@@ -56,3 +59,11 @@
 
 **sitting_force_no_alt**: (Default: 0)
   Disables the use of the walk key on your server
+
+
+#Hooks 
+  ### Client Hooks
+
+  ### Server Hooks
+
+
