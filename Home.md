@@ -1,24 +1,26 @@
-
-
-
 # ConVars
 
-### Client ConVars
+## Client ConVars
 **sitting_use_alt**: (Default: 1)
+
   Use the Walk key to sit, disable this to sit without using Walk 
 
 **sitting_ground_sit**: (Default: 1)
+
   Enable the Ground Sit feature
 
 **sitting_disallow_on_me**: (Default: 0)
+
   Disable people from sitting on you (Default: 0)
 
 **sitting_force_binds**: (Default: 0)
+
   Makes the code check for straight left alt instead of walk 
 
 
-### Server ConVars
+## Server ConVars
 **sitting_ent_mode**: (Default: 3)
+
 (1&2 will act like 3 without any CPPI compatible Prop Protection)
 
 | Value |                                           Effect                                       |
@@ -31,39 +33,53 @@
 
 
 **sitting_can_sit_on_players**: (Default: 1)
+
   Allow sitting on other players that are sitting down
 
 **sitting_can_sit_on_player_ent**: (Default: 1)
+
   Allows sitting on the player entity itself 
 
 **sitting_can_damage_players_sitting**: (Default: 0)
+
   Incredibly hacky way to enable damage on player sitting, this isn't at all perfect
 
 **sitting_allow_weapons_in_seat**: (Default: 0)
+
   Enables the use of sweps in sit any where seats
 
 **sitting_admin_only**: (Default: 0)
+
   Lock Sit Anywhere to admins (uses PLAYER:IsAdmin)
 
 **sitting_fix_leg_bug**: (Default: 1)
+
   Reintroduces the unusual leg bug that happened in the past for old time's sake
 
 **sitting_anti_prop_surf**: (Default: 1)
+
   Disables using physgun on sit anywhere props
 
 **sitting_anti_tool_abuse**: (Default: 1)
+
   Disables using tools on any entity with someone sitting on it
 
 **sitting_allow_ground_sit**: (Default: 1)
+
   Allows ground sitting on your server
 
 **sitting_force_no_alt**: (Default: 0)
+
   Disables the use of the walk key on your server
 
-
 #Hooks 
-  ### Client Hooks
+## Client Hooks 
+**ShouldSit**(Player ply)
 
-  ### Server Hooks
+return true to disable needing use
+   
+## Server Hooks
+**OnPlayerSit**  (Player ply, Vector pos, Angle ang, Entity parent, Number parentbone, Entity vehicle)
 
-
+Called whenever a player sits down
+      
