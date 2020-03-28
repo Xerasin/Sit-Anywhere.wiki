@@ -79,7 +79,7 @@
 > return false to DISALLOW sit 
 
 **ShouldAllowSit** (Player ply)
-> Return false to disable sitting for a player, takes priority over convars.
+> Return false to disable sitting for a player, takes priority over admin only convar.
 > 
 > return true to Allow the sit
 > 
