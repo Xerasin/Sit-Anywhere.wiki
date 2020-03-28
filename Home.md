@@ -63,7 +63,7 @@
 # Hooks 
 ## Client Hooks 
 **ShouldSit**    (Player ply)
-> return true to disable needing use
+> return true to disable needing walk to sit
 
 ## Server Hooks
 **OnPlayerSit**  (Player ply, Vector pos, Angle ang, Entity parent, Number parentbone, Entity vehicle)
