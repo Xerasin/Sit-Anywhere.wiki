@@ -1,7 +1,5 @@
-
 [ConVars](#convars)  
 [Hooks](#hooks)  
-
 # ConVars
 ## Client ConVars
 **sitting_use_alt**: (Default: 1)
