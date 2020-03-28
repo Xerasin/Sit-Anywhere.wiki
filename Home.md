@@ -53,7 +53,10 @@
 > Allows ground sitting on your server
 
 **sitting_force_no_alt**: (Default: 0)
-> Disables the use of the walk key on your server
+> Disables the need to use the walk key to sit for all users on your server
+
+**sitting_allow_tight_places**: (Default: 0)
+> Allows sitting in places where a player cannot physically stand
 
 # Hooks 
 ## Client Hooks 
