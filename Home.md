@@ -75,17 +75,20 @@
 > return false to cancel ground sit
 
 **CheckValidSit**  (Player ply, Table EyeTrace)
-> Checks if a sit is valid before sitting, takes priority over convars.
+> Checks if a sit is valid before sitting, takes priority over ConVars.
 > 
 > DONT RETURN ANYTHING UNLESS YOU WANT TO DISABLE THE ABOVE CONVARS!
-> 
-> return true to ALWAYS allow sit
-> 
-> return false to DISALLOW sit 
+| Return value |                                           Effect                                       |
+| ------------ |:--------------------------------------------------------------------------------------:|
+|    true      | Always Allow sit can weird things to ConVars                                           |
+|    false     | Denies sitting can do weird things to ConVars                                          |
+|    none      | Default behavior                                                                       |
+
 
 **ShouldAllowSit** (Player ply)
 > Return false to disable sitting for a player, takes priority over admin only convar.
-> 
-> return true to Allow the sit
-> 
-> return false to disallow the sit
+| Return value |                                           Effect                                       |
+| ------------ |:--------------------------------------------------------------------------------------:|
+|    true      | Always Allow sit can weird things to ConVars                                           |
+|    false     | Denies sitting can do weird things to ConVars                                          |
+|    none      | Default behavior                                                                       |
