@@ -78,6 +78,7 @@
 > Checks if a sit is valid before sitting, takes priority over ConVars.
 > 
 > DONT RETURN ANYTHING UNLESS YOU WANT TO DISABLE THE ABOVE CONVARS!
+
 | Return value |                                           Effect                                       |
 | ------------ |:--------------------------------------------------------------------------------------:|
 |    true      | Always Allow sit can weird things to ConVars                                           |
@@ -87,6 +88,7 @@
 
 **ShouldAllowSit** (Player ply)
 > Return false to disable sitting for a player, takes priority over admin only convar.
+
 | Return value |                                           Effect                                       |
 | ------------ |:--------------------------------------------------------------------------------------:|
 |    true      | Always Allow sit can weird things to ConVars                                           |
