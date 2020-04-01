@@ -81,8 +81,8 @@
 
 | Return value |                                           Effect                                       |
 | ------------ |:--------------------------------------------------------------------------------------:|
-|    true      | Always Allow sit can weird things to ConVars                                           |
-|    false     | Denies sitting can do weird things to ConVars                                          |
+|    true      | The seat position is valid                                                             |
+|    false     | The seat position isn't valid                                                          |
 |    none      | Default behavior                                                                       |
 
 
