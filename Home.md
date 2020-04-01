@@ -91,6 +91,6 @@
 
 | Return value |                                           Effect                                       |
 | ------------ |:--------------------------------------------------------------------------------------:|
-|    true      | Always Allow sit can weird things to ConVars                                           |
-|    false     | Denies sitting can do weird things to ConVars                                          |
+|    true      | Allows sit even when not admin                                                         |
+|    false     | Denies sitting under any circumstance                                                  |
 |    none      | Default behavior                                                                       |
