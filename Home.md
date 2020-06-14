@@ -52,9 +52,6 @@
 **sitting_allow_ground_sit**: (Default: 1)
 > Allows ground sitting on your server
 
-**sitting_force_no_alt**: (Default: 0)
-> Disables the need to use the walk key to sit for all users on your server
-
 **sitting_allow_tight_places**: (Default: 0)
 > Allows sitting in places where a player cannot physically stand
 > 
