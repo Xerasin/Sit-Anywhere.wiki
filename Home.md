@@ -1,6 +1,6 @@
 [ConVars](#convars)  
 [Hooks](#hooks)
-[MetaMethods](#meta) 
+[MetaMethods](#metamethods) 
 # ConVars
 ## Client ConVars
 **sitting_use_alt**: (Default: 1)
