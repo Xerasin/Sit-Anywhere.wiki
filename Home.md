@@ -1,6 +1,6 @@
 [ConVars](#convars)  
 [Hooks](#hooks) 
-[Meta Functions](#meta) 
+[MetaMethods](#meta) 
 # ConVars
 ## Client ConVars
 **sitting_use_alt**: (Default: 1)
@@ -100,5 +100,5 @@
 | ------------ |----------------|:---------------------------------------------------------------------:|
 |    true      |   Vehicle veh  |         Stop sit processing and return vehicle if created             |
 |    any       |      any       |                     Continue sit processing                           |
-# Meta Functions
+# MetaMethods
 ## Player 
