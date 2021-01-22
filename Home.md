@@ -96,6 +96,6 @@
 > Bit of an internal function that allows you to define your own behavior for when someone presses ALT+E (look at ground_sit for an example)
 
 | Return value | Return value 2 |                          Effect                                       |
-| ------------ |:--------------------------------------------------------------------------------------:|
+| ------------ |----------------|:---------------------------------------------------------------------:|
 |    true      |   Vehicle veh  |         Stop sit processing and return vehicle if created             |
 |    any       |      any       |                     Continue sit processing                           |
