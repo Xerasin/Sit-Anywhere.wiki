@@ -1,5 +1,5 @@
 [ConVars](#convars)  
-[Hooks](#hooks) 
+[Hooks](#hooks)
 [MetaMethods](#meta) 
 # ConVars
 ## Client ConVars
@@ -100,5 +100,6 @@
 | ------------ |----------------|:---------------------------------------------------------------------:|
 |    true      |   Vehicle veh  |         Stop sit processing and return vehicle if created             |
 |    any       |      any       |                     Continue sit processing                           |
+
 # MetaMethods
 ## Player 
