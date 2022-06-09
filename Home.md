@@ -2,7 +2,7 @@
 [Hooks](#hooks)    
 [MetaMethods](#metamethods)   
 # ConVars
-## Client ConVars
+## Client
 **sitting_use_alt**: (Default: 1)
 > Use the Walk key to sit, disable this to sit without using Walk 
 
@@ -15,7 +15,7 @@
 **sitting_force_binds**: (Default: 0)
 > Makes the code check for straight left alt instead of walk 
 
-## Server ConVars
+## Server
 **sitting_ent_mode**: (Default: 3)
 > Changes what entities you can sit on (1&2 will act like 3 without a CPPI compatible Prop Protection)
 
