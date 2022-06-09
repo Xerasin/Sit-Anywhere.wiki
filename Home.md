@@ -105,3 +105,6 @@
 
 **IsPlayerSittingOn** (ply)
 > returns true if the player is sitting on the provided player
+
+**GetSitting** ()
+> returns sit anywhere seat or false
