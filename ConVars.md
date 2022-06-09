@@ -1,12 +1,13 @@
 # Client
+
 **sitting_use_walk**: (Default: 1)
-> Use the Walk key to sit, disable this to sit by just pressing use.
+> Use the walk key when sitting anywhere, disable this to sit by just pressing use.
 
-**sitting_force_alt**: (Default: 0)
-> Disable people from sitting on you (Default: 0)
-
-**sitting_force_binds**: (Default: 0)
+**sitting_force_left_alt**: (Default: 0)
 > Makes the code check for straight left alt instead of walk 
+
+**sitting_disallow_on_me**: (Default: 0)
+> Disable people from sitting on you (Default: 0)
 
 **sitting_ground_sit**: (Default: 1)
 > Enable the Ground Sit feature
