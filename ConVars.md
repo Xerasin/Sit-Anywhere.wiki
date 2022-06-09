@@ -51,3 +51,6 @@
 > Allows sitting in places where a player cannot physically stand
 > 
 > Enabling this will enable a ceiling clipping exploit!
+
+**sitting_force_no_walk**: (Default: 0)
+> Disables the need for using walk to sit anywhere on your server.
