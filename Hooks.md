@@ -1,9 +1,8 @@
-# Hooks 
-## Client Hooks 
+# Client
 **ShouldSit**    (Player ply)
 > return true to disable needing walk to sit
 
-## Server Hooks
+# Server
 **OnPlayerSit**  (Player ply, Vector pos, Angle ang, Entity parent, Number parentbone, Entity vehicle)
 > Called whenever a player sits down
 > return false to cancel sit
