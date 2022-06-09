@@ -41,9 +41,6 @@
 **sitting_admin_only**: (Default: 0)
 > Lock Sit Anywhere to admins (uses PLAYER:IsAdmin)
 
-**sitting_fix_leg_bug**: (Default: 1)
-> Reintroduces the unusual leg bug that happened in the past for old time's sake
-
 **sitting_anti_prop_surf**: (Default: 1)
 > Disables using physgun on sit anywhere props
 
