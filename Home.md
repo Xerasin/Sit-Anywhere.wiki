@@ -108,3 +108,10 @@
 
 **GetSitting** ()
 > returns sit anywhere seat or false
+
+**ExitSit** ()
+> exit sit anywhere
+
+## Entity
+**IsSitAnywhereSeat** ()
+> returns if entity is a sitanywhere seat
