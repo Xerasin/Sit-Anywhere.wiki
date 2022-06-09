@@ -1,9 +1,4 @@
-[ConVars](#convars)  
-[Hooks](#hooks)    
-[MetaMethods](#metamethods)   
-
-# MetaMethods
-## Player 
+# Player 
 **GetSitters** ()
 > returns a list of seats and holders that are attached to this player
 
@@ -16,6 +11,6 @@
 **ExitSit** ()
 > exit sit anywhere
 
-## Entity
+# Entity
 **IsSitAnywhereSeat** ()
 > returns if entity is a sitanywhere seat
