@@ -31,6 +31,7 @@
 
 **sitting_can_damage_players_sitting**: (Default: 0)
 > Incredibly hacky way to enable damage on player sitting, this isn't at all perfect and probably won't work for you.
+> I WILL NOT PROVIDE SUPPORT IF THE ISSUE YOU ARE EXPERIENCED IS FIXED BY DISABLING THIS CONVAR.
 
 **sitting_allow_weapons_in_seat**: (Default: 0)
 > Enables the use of sweps in sit any where seats
