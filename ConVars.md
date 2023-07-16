@@ -30,7 +30,7 @@
 > Allows sitting on the player entity itself 
 
 **sitting_can_damage_players_sitting**: (Default: 0)
-> Incredibly hacky way to enable damage on player sitting, this isn't at all perfect
+> Incredibly hacky way to enable damage on player sitting, this isn't at all perfect and probably won't work for you.
 
 **sitting_allow_weapons_in_seat**: (Default: 0)
 > Enables the use of sweps in sit any where seats
